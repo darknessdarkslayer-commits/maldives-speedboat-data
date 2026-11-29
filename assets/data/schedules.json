@@ -1,0 +1,836 @@
+{
+  "data": [
+    {
+      "id": "cmwy3kqvw0004y3mq767358b0",
+      "routeId": "cmwi7k11q00496ytpffvywr29",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "captainPhone": "+9607771234",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 480,
+      "arrivalTimeMinutes": 540,
+      "frequencyDays": 1,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 150,
+      "childPrice": 75,
+      "infantPrice": 35,
+      "createdAt": "2026-11-26T22:01:41.661Z",
+      "updatedAt": "2026-11-26T22:01:41.661Z",
+      "route": {
+        "id": "cmwi7k11q00496ytpffvywr29",
+        "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "distanceKm": 6,
+        "estimatedDurationMinutes": 10,
+        "routeType": "launch",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.823Z",
+        "updatedAt": "2026-11-26T20:09:26.278Z",
+        "departureIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+          "code": "FEY",
+          "nameEn": "Feydhoo",
+          "nameDv": "ފޭދޫ",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwys2yil001ajtduij5b1gt6",
+      "routeId": "cmwi7k11q00496ytpffvywr29",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "captainPhone": "+9607772345",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 480,
+      "arrivalTimeMinutes": 540,
+      "frequencyDays": 1,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 150,
+      "childPrice": null,
+      "infantPrice": null,
+      "createdAt": "2026-11-27T09:27:42.141Z",
+      "updatedAt": "2026-11-27T09:27:42.141Z",
+      "route": {
+        "id": "cmwi7k11q00496ytpffvywr29",
+        "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "distanceKm": 6,
+        "estimatedDurationMinutes": 10,
+        "routeType": "launch",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.823Z",
+        "updatedAt": "2026-11-26T20:09:26.278Z",
+        "departureIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+          "code": "FEY",
+          "nameEn": "Feydhoo",
+          "nameDv": "ފޭދޫ",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwys3vca0010dy95svaxbqv3",
+      "routeId": "cmwi7k11q00496ytpffvywr29",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "captainPhone": "+9607773456",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 480,
+      "arrivalTimeMinutes": 540,
+      "frequencyDays": 1,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 150,
+      "childPrice": null,
+      "infantPrice": null,
+      "createdAt": "2026-11-27T09:28:24.682Z",
+      "updatedAt": "2026-11-27T09:28:24.682Z",
+      "route": {
+        "id": "cmwi7k11q00496ytpffvywr29",
+        "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "distanceKm": 6,
+        "estimatedDurationMinutes": 10,
+        "routeType": "launch",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.823Z",
+        "updatedAt": "2026-11-26T20:09:26.278Z",
+        "departureIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+          "code": "FEY",
+          "nameEn": "Feydhoo",
+          "nameDv": "ފޭދޫ",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwys74it000ygb97v7b1u4fk",
+      "routeId": "cmwi7k11q00496ytpffvywr29",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "captainPhone": "+9607774567",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 480,
+      "arrivalTimeMinutes": 540,
+      "frequencyDays": 1,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 150,
+      "childPrice": null,
+      "infantPrice": null,
+      "createdAt": "2026-11-27T09:30:56.550Z",
+      "updatedAt": "2026-11-27T09:30:56.550Z",
+      "route": {
+        "id": "cmwi7k11q00496ytpffvywr29",
+        "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "distanceKm": 6,
+        "estimatedDurationMinutes": 10,
+        "routeType": "launch",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.823Z",
+        "updatedAt": "2026-11-26T20:09:26.278Z",
+        "departureIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+          "code": "FEY",
+          "nameEn": "Feydhoo",
+          "nameDv": "ފޭދޫ",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwysx2fj000y4z1ivamy8hlx",
+      "routeId": "cmwi7k11q00496ytpffvywr29",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 480,
+      "arrivalTimeMinutes": 540,
+      "frequencyDays": 1,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 150,
+      "childPrice": null,
+      "infantPrice": null,
+      "createdAt": "2026-11-27T09:51:06.896Z",
+      "updatedAt": "2026-11-27T09:51:06.896Z",
+      "route": {
+        "id": "cmwi7k11q00496ytpffvywr29",
+        "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "distanceKm": 6,
+        "estimatedDurationMinutes": 10,
+        "routeType": "launch",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.823Z",
+        "updatedAt": "2026-11-26T20:09:26.278Z",
+        "departureIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+          "code": "FEY",
+          "nameEn": "Feydhoo",
+          "nameDv": "ފޭދޫ",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwytjgp100044kfmuuuxgevm",
+      "routeId": "cmwi7k11q00496ytpffvywr29",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 480,
+      "arrivalTimeMinutes": 540,
+      "frequencyDays": 1,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 150,
+      "childPrice": null,
+      "infantPrice": null,
+      "createdAt": "2026-11-27T10:08:31.813Z",
+      "updatedAt": "2026-11-27T10:08:31.813Z",
+      "route": {
+        "id": "cmwi7k11q00496ytpffvywr29",
+        "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "distanceKm": 6,
+        "estimatedDurationMinutes": 10,
+        "routeType": "launch",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.823Z",
+        "updatedAt": "2026-11-26T20:09:26.278Z",
+        "departureIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+          "code": "FEY",
+          "nameEn": "Feydhoo",
+          "nameDv": "ފޭދޫ",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwy3kqw60006y3mqla4ox6lf",
+      "routeId": "cmwi7k11q00496ytpffvywr29",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 600,
+      "arrivalTimeMinutes": 660,
+      "frequencyDays": 7,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 200,
+      "childPrice": 100,
+      "infantPrice": 50,
+      "createdAt": "2026-11-26T22:01:41.670Z",
+      "updatedAt": "2026-11-26T22:01:41.670Z",
+      "route": {
+        "id": "cmwi7k11q00496ytpffvywr29",
+        "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "distanceKm": 6,
+        "estimatedDurationMinutes": 10,
+        "routeType": "launch",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.823Z",
+        "updatedAt": "2026-11-26T20:09:26.278Z",
+        "departureIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+          "code": "FEY",
+          "nameEn": "Feydhoo",
+          "nameDv": "ފޭދޫ",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwys2yiv001cjtducivbdiuw",
+      "routeId": "cmwi7k11q00496ytpffvywr29",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 600,
+      "arrivalTimeMinutes": 660,
+      "frequencyDays": 7,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 200,
+      "childPrice": null,
+      "infantPrice": null,
+      "createdAt": "2026-11-27T09:27:42.151Z",
+      "updatedAt": "2026-11-27T09:27:42.151Z",
+      "route": {
+        "id": "cmwi7k11q00496ytpffvywr29",
+        "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "distanceKm": 6,
+        "estimatedDurationMinutes": 10,
+        "routeType": "launch",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.823Z",
+        "updatedAt": "2026-11-26T20:09:26.278Z",
+        "departureIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+          "code": "FEY",
+          "nameEn": "Feydhoo",
+          "nameDv": "ފޭދޫ",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwys3vcy0012dy95u0t4myje",
+      "routeId": "cmwi7k11q00496ytpffvywr29",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 600,
+      "arrivalTimeMinutes": 660,
+      "frequencyDays": 7,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 200,
+      "childPrice": null,
+      "infantPrice": null,
+      "createdAt": "2026-11-27T09:28:24.707Z",
+      "updatedAt": "2026-11-27T09:28:24.707Z",
+      "route": {
+        "id": "cmwi7k11q00496ytpffvywr29",
+        "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "distanceKm": 6,
+        "estimatedDurationMinutes": 10,
+        "routeType": "launch",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.823Z",
+        "updatedAt": "2026-11-26T20:09:26.278Z",
+        "departureIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+          "code": "FEY",
+          "nameEn": "Feydhoo",
+          "nameDv": "ފޭދޫ",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwys74j70010gb97ckym3gt1",
+      "routeId": "cmwi7k11q00496ytpffvywr29",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 600,
+      "arrivalTimeMinutes": 660,
+      "frequencyDays": 7,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 200,
+      "childPrice": null,
+      "infantPrice": null,
+      "createdAt": "2026-11-27T09:30:56.563Z",
+      "updatedAt": "2026-11-27T09:30:56.563Z",
+      "route": {
+        "id": "cmwi7k11q00496ytpffvywr29",
+        "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "distanceKm": 6,
+        "estimatedDurationMinutes": 10,
+        "routeType": "launch",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.823Z",
+        "updatedAt": "2026-11-26T20:09:26.278Z",
+        "departureIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+          "code": "FEY",
+          "nameEn": "Feydhoo",
+          "nameDv": "ފޭދޫ",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwysx2fu00104z1ih1lwo8gz",
+      "routeId": "cmwi7k11q00496ytpffvywr29",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 600,
+      "arrivalTimeMinutes": 660,
+      "frequencyDays": 7,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 200,
+      "childPrice": null,
+      "infantPrice": null,
+      "createdAt": "2026-11-27T09:51:06.906Z",
+      "updatedAt": "2026-11-27T09:51:06.906Z",
+      "route": {
+        "id": "cmwi7k11q00496ytpffvywr29",
+        "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "distanceKm": 6,
+        "estimatedDurationMinutes": 10,
+        "routeType": "launch",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.823Z",
+        "updatedAt": "2026-11-26T20:09:26.278Z",
+        "departureIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+          "code": "FEY",
+          "nameEn": "Feydhoo",
+          "nameDv": "ފޭދޫ",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwytjgpc00064kfmmq4qd2yn",
+      "routeId": "cmwi7k11q00496ytpffvywr29",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 600,
+      "arrivalTimeMinutes": 660,
+      "frequencyDays": 7,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 200,
+      "childPrice": null,
+      "infantPrice": null,
+      "createdAt": "2026-11-27T10:08:31.824Z",
+      "updatedAt": "2026-11-27T10:08:31.824Z",
+      "route": {
+        "id": "cmwi7k11q00496ytpffvywr29",
+        "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "distanceKm": 6,
+        "estimatedDurationMinutes": 10,
+        "routeType": "launch",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.823Z",
+        "updatedAt": "2026-11-26T20:09:26.278Z",
+        "departureIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+          "code": "FEY",
+          "nameEn": "Feydhoo",
+          "nameDv": "ފޭދޫ",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwyzz900106ytpzz99zzzzz",
+      "routeId": "cmwi7k11z00506ytpzz99zzzzz",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "captainPhone": "+9607771111",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 420,
+      "arrivalTimeMinutes": 435,
+      "frequencyDays": 1,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 150,
+      "childPrice": 75,
+      "infantPrice": 35,
+      "createdAt": "2026-11-26T22:01:41.661Z",
+      "updatedAt": "2026-11-26T22:01:41.661Z",
+      "route": {
+        "id": "cmwi7k11z00506ytpzz99zzzzz",
+        "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+        "arrivalIslandId": "cmwi7k11x004z6ytpzz88zzzzz",
+        "distanceKm": 1,
+        "estimatedDurationMinutes": 5,
+        "routeType": "speedboat",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.748Z",
+        "updatedAt": "2026-11-26T20:09:26.210Z",
+        "departureIsland": {
+          "id": "cmwi7k0ui000n6ytp9o47f5fd",
+          "code": "VIA",
+          "nameEn": "Velana Airport",
+          "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+          "atoll": {
+            "id": "cmwi7k0tf00076ytpyuiquk3s",
+            "code": "K",
+            "nameEn": "Kaafu",
+            "nameDv": "ކާފު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k11x004z6ytpzz88zzzzz",
+          "code": "MLE",
+          "nameEn": "Malé",
+          "nameDv": "މާލެ",
+          "atoll": {
+            "id": "cmwi7k0tf00076ytpyuiquk3s",
+            "code": "K",
+            "nameEn": "Kaafu",
+            "nameDv": "ކާފު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwyzz900116ytpzz99zzzzz",
+      "routeId": "cmwi7k11z00506ytpzz99zzzzz",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "captainPhone": "+9607771111",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 540,
+      "arrivalTimeMinutes": 555,
+      "frequencyDays": 1,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 150,
+      "childPrice": 75,
+      "infantPrice": 35,
+      "createdAt": "2026-11-26T22:01:41.661Z",
+      "updatedAt": "2026-11-26T22:01:41.661Z",
+      "route": {
+        "id": "cmwi7k11z00506ytpzz99zzzzz",
+        "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+        "arrivalIslandId": "cmwi7k11x004z6ytpzz88zzzzz",
+        "distanceKm": 1,
+        "estimatedDurationMinutes": 5,
+        "routeType": "speedboat",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.748Z",
+        "updatedAt": "2026-11-26T20:09:26.210Z",
+        "departureIsland": {
+          "id": "cmwi7k0ui000n6ytp9o47f5fd",
+          "code": "VIA",
+          "nameEn": "Velana Airport",
+          "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+          "atoll": {
+            "id": "cmwi7k0tf00076ytpyuiquk3s",
+            "code": "K",
+            "nameEn": "Kaafu",
+            "nameDv": "ކާފު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k11x004z6ytpzz88zzzzz",
+          "code": "MLE",
+          "nameEn": "Malé",
+          "nameDv": "މާލެ",
+          "atoll": {
+            "id": "cmwi7k0tf00076ytpyuiquk3s",
+            "code": "K",
+            "nameEn": "Kaafu",
+            "nameDv": "ކާފު"
+          }
+        }
+      },
+      "boat": null
+    },
+    {
+      "id": "cmwyzz900126ytpzz99zzzzz",
+      "routeId": "cmwi7k11y00516ytpzz99zzzzz",
+      "boatId": null,
+      "ownerId": "cmwy17i7l0008symf4bvm93j7",
+      "captainPhone": "+9607771112",
+      "scheduleType": "scheduled",
+      "departureTimeMinutes": 480,
+      "arrivalTimeMinutes": 550,
+      "frequencyDays": 1,
+      "isActive": true,
+      "validFrom": null,
+      "validTo": null,
+      "daysOfWeek": null,
+      "basePrice": 850,
+      "childPrice": 425,
+      "infantPrice": 190,
+      "createdAt": "2026-11-26T22:01:41.661Z",
+      "updatedAt": "2026-11-26T22:01:41.661Z",
+      "route": {
+        "id": "cmwi7k11y00516ytpzz99zzzzz",
+        "departureIslandId": "cmwi7k11x004z6ytpzz88zzzzz",
+        "arrivalIslandId": "cmwi7k0x600256ytp7p29eoax",
+        "distanceKm": 250,
+        "estimatedDurationMinutes": 70,
+        "routeType": "speedboat",
+        "isActive": true,
+        "createdAt": "2026-11-15T19:08:47.745Z",
+        "updatedAt": "2026-11-26T20:09:26.208Z",
+        "departureIsland": {
+          "id": "cmwi7k11x004z6ytpzz88zzzzz",
+          "code": "MLE",
+          "nameEn": "Malé",
+          "nameDv": "މާލެ",
+          "atoll": {
+            "id": "cmwi7k0tf00076ytpyuiquk3s",
+            "code": "K",
+            "nameEn": "Kaafu",
+            "nameDv": "ކާފު"
+          }
+        },
+        "arrivalIsland": {
+          "id": "cmwi7k0x600256ytp7p29eoax",
+          "code": "GAN",
+          "nameEn": "Gan",
+          "nameDv": "ގަން",
+          "atoll": {
+            "id": "cmwi7k0ub000j6ytp90pdas08",
+            "code": "S",
+            "nameEn": "Seenu",
+            "nameDv": "ސީނު"
+          }
+        }
+      },
+      "boat": null
+    }
+  ]
+}

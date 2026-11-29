@@ -1,0 +1,1436 @@
+{
+  "data": [
+    {
+      "id": "cmwi7k11q00496ytpffvywr29",
+      "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+      "arrivalIslandId": "cmwi7k0xh002b6ytp0dpe2nqc",
+      "distanceKm": 6,
+      "estimatedDurationMinutes": 10,
+      "routeType": "launch",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.823Z",
+      "updatedAt": "2026-11-26T20:09:26.278Z",
+      "departureIsland": {
+        "id": "cmwi7k0x600256ytp7p29eoax",
+        "code": "GAN",
+        "nameEn": "Gan",
+        "nameDv": "ގަން",
+        "atoll": {
+          "id": "cmwi7k0ub000j6ytp90pdas08",
+          "code": "S",
+          "nameEn": "Seenu",
+          "nameDv": "ސީނު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0xh002b6ytp0dpe2nqc",
+        "code": "FEY",
+        "nameEn": "Feydhoo",
+        "nameDv": "ފޭދޫ",
+        "atoll": {
+          "id": "cmwi7k0ub000j6ytp90pdas08",
+          "code": "S",
+          "nameEn": "Seenu",
+          "nameDv": "ސީނު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k11q00496ytpffvywr29-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 90
+        },
+        {
+          "id": "cmwi7k11q00496ytpffvywr29-12:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 720,
+          "basePrice": 90
+        },
+        {
+          "id": "cmwi7k11q00496ytpffvywr29-16:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 960,
+          "basePrice": 90
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k11n00476ytpesb1h5b2",
+      "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+      "arrivalIslandId": "cmwi7k0xd00296ytp9v9e6d9n",
+      "distanceKm": 8,
+      "estimatedDurationMinutes": 12,
+      "routeType": "launch",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.819Z",
+      "updatedAt": "2026-11-26T20:09:26.275Z",
+      "departureIsland": {
+        "id": "cmwi7k0x600256ytp7p29eoax",
+        "code": "GAN",
+        "nameEn": "Gan",
+        "nameDv": "ގަން",
+        "atoll": {
+          "id": "cmwi7k0ub000j6ytp90pdas08",
+          "code": "S",
+          "nameEn": "Seenu",
+          "nameDv": "ސީނު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0xd00296ytp9v9e6d9n",
+        "code": "MAR",
+        "nameEn": "Maradhoo",
+        "nameDv": "މަރަދޫ",
+        "atoll": {
+          "id": "cmwi7k0ub000j6ytp90pdas08",
+          "code": "S",
+          "nameEn": "Seenu",
+          "nameDv": "ސީނު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k11n00476ytpesb1h5b2-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 120
+        },
+        {
+          "id": "cmwi7k11n00476ytpesb1h5b2-12:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 720,
+          "basePrice": 120
+        },
+        {
+          "id": "cmwi7k11n00476ytpesb1h5b2-16:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 960,
+          "basePrice": 120
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k11j00456ytpvs0kox9n",
+      "departureIslandId": "cmwi7k0x600256ytp7p29eoax",
+      "arrivalIslandId": "cmwi7k0xa00276ytp7rlo8i3x",
+      "distanceKm": 5,
+      "estimatedDurationMinutes": 10,
+      "routeType": "launch",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.815Z",
+      "updatedAt": "2026-11-26T20:09:26.271Z",
+      "departureIsland": {
+        "id": "cmwi7k0x600256ytp7p29eoax",
+        "code": "GAN",
+        "nameEn": "Gan",
+        "nameDv": "ގަން",
+        "atoll": {
+          "id": "cmwi7k0ub000j6ytp90pdas08",
+          "code": "S",
+          "nameEn": "Seenu",
+          "nameDv": "ސީނު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0xa00276ytp7rlo8i3x",
+        "code": "HIT",
+        "nameEn": "Hithadhoo",
+        "nameDv": "ހިތަދޫ",
+        "atoll": {
+          "id": "cmwi7k0ub000j6ytp90pdas08",
+          "code": "S",
+          "nameEn": "Seenu",
+          "nameDv": "ސީނު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k11j00456ytpvs0kox9n-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 75
+        },
+        {
+          "id": "cmwi7k11j00456ytpvs0kox9n-12:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 720,
+          "basePrice": 75
+        },
+        {
+          "id": "cmwi7k11j00456ytpvs0kox9n-16:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 960,
+          "basePrice": 75
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k11d00436ytpyo59emar",
+      "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+      "arrivalIslandId": "cmwi7k0wi001t6ytpxb82zh9z",
+      "distanceKm": 82,
+      "estimatedDurationMinutes": 105,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.809Z",
+      "updatedAt": "2026-11-26T20:09:26.268Z",
+      "departureIsland": {
+        "id": "cmwi7k0ui000n6ytp9o47f5fd",
+        "code": "VIA",
+        "nameEn": "Velana Airport",
+        "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0wi001t6ytpxb82zh9z",
+        "code": "MAH",
+        "nameEn": "Mahibadhoo",
+        "nameDv": "މަހިބަދޫ",
+        "atoll": {
+          "id": "cmwi7k0tk00096ytpc0mzzmep",
+          "code": "ADh",
+          "nameEn": "Alifu Dhaalu",
+          "nameDv": "އަލިފު ދާލު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k11d00436ytpyo59emar-07:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 420,
+          "basePrice": 1230
+        },
+        {
+          "id": "cmwi7k11d00436ytpyo59emar-11:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 660,
+          "basePrice": 1230
+        },
+        {
+          "id": "cmwi7k11d00436ytpyo59emar-15:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 900,
+          "basePrice": 1230
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k11900416ytpbvyp0iuw",
+      "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+      "arrivalIslandId": "cmwi7k0ws001z6ytplifm8j6x",
+      "distanceKm": 88,
+      "estimatedDurationMinutes": 115,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.805Z",
+      "updatedAt": "2026-11-26T20:09:26.265Z",
+      "departureIsland": {
+        "id": "cmwi7k0ui000n6ytp9o47f5fd",
+        "code": "VIA",
+        "nameEn": "Velana Airport",
+        "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0ws001z6ytplifm8j6x",
+        "code": "DHA",
+        "nameEn": "Dhangethi",
+        "nameDv": "ދަނގެތި",
+        "atoll": {
+          "id": "cmwi7k0tk00096ytpc0mzzmep",
+          "code": "ADh",
+          "nameEn": "Alifu Dhaalu",
+          "nameDv": "އަލިފު ދާލު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k11900416ytpbvyp0iuw-07:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 420,
+          "basePrice": 1320
+        },
+        {
+          "id": "cmwi7k11900416ytpbvyp0iuw-11:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 660,
+          "basePrice": 1320
+        },
+        {
+          "id": "cmwi7k11900416ytpbvyp0iuw-15:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 900,
+          "basePrice": 1320
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k111003x6ytpv7eix9na",
+      "departureIslandId": "cmwi7k0vt001f6ytpk1tt4oad",
+      "arrivalIslandId": "cmwi7k0w0001j6ytp141pfgsr",
+      "distanceKm": 8,
+      "estimatedDurationMinutes": 15,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.798Z",
+      "updatedAt": "2026-11-26T20:09:26.259Z",
+      "departureIsland": {
+        "id": "cmwi7k0vt001f6ytpk1tt4oad",
+        "code": "RAS",
+        "nameEn": "Rasdhoo",
+        "nameDv": "ރަސްދޫ",
+        "atoll": {
+          "id": "cmwi7k0th00086ytperq4e5cz",
+          "code": "AA",
+          "nameEn": "Alifu Alifu",
+          "nameDv": "އަލިފު އަލިފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0w0001j6ytp141pfgsr",
+        "code": "UKU",
+        "nameEn": "Ukulhas",
+        "nameDv": "އުކުޅަސް",
+        "atoll": {
+          "id": "cmwi7k0th00086ytperq4e5cz",
+          "code": "AA",
+          "nameEn": "Alifu Alifu",
+          "nameDv": "އަލިފު އަލިފު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k111003x6ytpv7eix9na-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 120
+        },
+        {
+          "id": "cmwi7k111003x6ytpv7eix9na-11:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 660,
+          "basePrice": 120
+        },
+        {
+          "id": "cmwi7k111003x6ytpv7eix9na-14:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 840,
+          "basePrice": 120
+        },
+        {
+          "id": "cmwi7k111003x6ytpv7eix9na-17:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 1020,
+          "basePrice": 120
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k10y003v6ytp1ao9wu3r",
+      "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+      "arrivalIslandId": "cmwi7k0w0001j6ytp141pfgsr",
+      "distanceKm": 52,
+      "estimatedDurationMinutes": 72,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.794Z",
+      "updatedAt": "2026-11-26T20:09:26.254Z",
+      "departureIsland": {
+        "id": "cmwi7k0ui000n6ytp9o47f5fd",
+        "code": "VIA",
+        "nameEn": "Velana Airport",
+        "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0w0001j6ytp141pfgsr",
+        "code": "UKU",
+        "nameEn": "Ukulhas",
+        "nameDv": "އުކުޅަސް",
+        "atoll": {
+          "id": "cmwi7k0th00086ytperq4e5cz",
+          "code": "AA",
+          "nameEn": "Alifu Alifu",
+          "nameDv": "އަލިފު އަލިފު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k10y003v6ytp1ao9wu3r-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 780
+        },
+        {
+          "id": "cmwi7k10y003v6ytp1ao9wu3r-11:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 660,
+          "basePrice": 780
+        },
+        {
+          "id": "cmwi7k10y003v6ytp1ao9wu3r-14:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 840,
+          "basePrice": 780
+        },
+        {
+          "id": "cmwi7k10y003v6ytp1ao9wu3r-17:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 1020,
+          "basePrice": 780
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k10u003t6ytpo990t8li",
+      "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+      "arrivalIslandId": "cmwi7k0vx001h6ytp4sffrrl5",
+      "distanceKm": 50,
+      "estimatedDurationMinutes": 70,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.791Z",
+      "updatedAt": "2026-11-26T20:09:26.251Z",
+      "departureIsland": {
+        "id": "cmwi7k0ui000n6ytp9o47f5fd",
+        "code": "VIA",
+        "nameEn": "Velana Airport",
+        "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0vx001h6ytp4sffrrl5",
+        "code": "THO",
+        "nameEn": "Thoddoo",
+        "nameDv": "ތޮދޫ",
+        "atoll": {
+          "id": "cmwi7k0th00086ytperq4e5cz",
+          "code": "AA",
+          "nameEn": "Alifu Alifu",
+          "nameDv": "އަލިފު އަލިފު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k10u003t6ytpo990t8li-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 750
+        },
+        {
+          "id": "cmwi7k10u003t6ytpo990t8li-11:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 660,
+          "basePrice": 750
+        },
+        {
+          "id": "cmwi7k10u003t6ytpo990t8li-14:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 840,
+          "basePrice": 750
+        },
+        {
+          "id": "cmwi7k10u003t6ytpo990t8li-17:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 1020,
+          "basePrice": 750
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k10r003r6ytpcjghtuvm",
+      "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+      "arrivalIslandId": "cmwi7k0vt001f6ytpk1tt4oad",
+      "distanceKm": 55,
+      "estimatedDurationMinutes": 75,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.788Z",
+      "updatedAt": "2026-11-26T20:09:26.248Z",
+      "departureIsland": {
+        "id": "cmwi7k0ui000n6ytp9o47f5fd",
+        "code": "VIA",
+        "nameEn": "Velana Airport",
+        "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0vt001f6ytpk1tt4oad",
+        "code": "RAS",
+        "nameEn": "Rasdhoo",
+        "nameDv": "ރަސްދޫ",
+        "atoll": {
+          "id": "cmwi7k0th00086ytperq4e5cz",
+          "code": "AA",
+          "nameEn": "Alifu Alifu",
+          "nameDv": "އަލިފު އަލިފު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k10r003r6ytpcjghtuvm-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 825
+        },
+        {
+          "id": "cmwi7k10r003r6ytpcjghtuvm-11:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 660,
+          "basePrice": 825
+        },
+        {
+          "id": "cmwi7k10r003r6ytpcjghtuvm-14:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 840,
+          "basePrice": 825
+        },
+        {
+          "id": "cmwi7k10r003r6ytpcjghtuvm-17:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 1020,
+          "basePrice": 825
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k10o003p6ytpemin4gj6",
+      "departureIslandId": "cmwi7k0vg00176ytp39k577lj",
+      "arrivalIslandId": "cmwi7k0vj00196ytpueb55inb",
+      "distanceKm": 5,
+      "estimatedDurationMinutes": 10,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.785Z",
+      "updatedAt": "2026-11-26T20:09:26.245Z",
+      "departureIsland": {
+        "id": "cmwi7k0vg00176ytp39k577lj",
+        "code": "KEY",
+        "nameEn": "Keyodhoo",
+        "nameDv": "ކޭއޮދޫ",
+        "atoll": {
+          "id": "cmwi7k0tn000a6ytpu75mgq6w",
+          "code": "V",
+          "nameEn": "Vaavu",
+          "nameDv": "ވާއްވު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0vj00196ytpueb55inb",
+        "code": "RAK",
+        "nameEn": "Rakeedhoo",
+        "nameDv": "ރަކީދޫ",
+        "atoll": {
+          "id": "cmwi7k0tn000a6ytpu75mgq6w",
+          "code": "V",
+          "nameEn": "Vaavu",
+          "nameDv": "ވާއްވު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k10o003p6ytpemin4gj6-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 75
+        },
+        {
+          "id": "cmwi7k10o003p6ytpemin4gj6-12:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 720,
+          "basePrice": 75
+        },
+        {
+          "id": "cmwi7k10o003p6ytpemin4gj6-16:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 960,
+          "basePrice": 75
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k10l003n6ytp6769w9ld",
+      "departureIslandId": "cmwi7k0vc00156ytpgfpjlpyc",
+      "arrivalIslandId": "cmwi7k0vg00176ytp39k577lj",
+      "distanceKm": 5,
+      "estimatedDurationMinutes": 10,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.781Z",
+      "updatedAt": "2026-11-26T20:09:26.242Z",
+      "departureIsland": {
+        "id": "cmwi7k0vc00156ytpgfpjlpyc",
+        "code": "FUL",
+        "nameEn": "Fulidhoo",
+        "nameDv": "ފުލިދޫ",
+        "atoll": {
+          "id": "cmwi7k0tn000a6ytpu75mgq6w",
+          "code": "V",
+          "nameEn": "Vaavu",
+          "nameDv": "ވާއްވު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0vg00176ytp39k577lj",
+        "code": "KEY",
+        "nameEn": "Keyodhoo",
+        "nameDv": "ކޭއޮދޫ",
+        "atoll": {
+          "id": "cmwi7k0tn000a6ytpu75mgq6w",
+          "code": "V",
+          "nameEn": "Vaavu",
+          "nameDv": "ވާއްވު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k10l003n6ytp6769w9ld-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 75
+        },
+        {
+          "id": "cmwi7k10l003n6ytp6769w9ld-12:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 720,
+          "basePrice": 75
+        },
+        {
+          "id": "cmwi7k10l003n6ytp6769w9ld-16:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 960,
+          "basePrice": 75
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k10i003l6ytp4c8e3czm",
+      "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+      "arrivalIslandId": "cmwi7k0vp001d6ytpepwunzal",
+      "distanceKm": 60,
+      "estimatedDurationMinutes": 85,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.778Z",
+      "updatedAt": "2026-11-26T20:09:26.239Z",
+      "departureIsland": {
+        "id": "cmwi7k0ui000n6ytp9o47f5fd",
+        "code": "VIA",
+        "nameEn": "Velana Airport",
+        "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0vp001d6ytpepwunzal",
+        "code": "FEL",
+        "nameEn": "Felidhoo",
+        "nameDv": "ފެލިދޫ",
+        "atoll": {
+          "id": "cmwi7k0tn000a6ytpu75mgq6w",
+          "code": "V",
+          "nameEn": "Vaavu",
+          "nameDv": "ވާއްވު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k10i003l6ytp4c8e3czm-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 900
+        },
+        {
+          "id": "cmwi7k10i003l6ytp4c8e3czm-12:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 720,
+          "basePrice": 900
+        },
+        {
+          "id": "cmwi7k10i003l6ytp4c8e3czm-16:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 960,
+          "basePrice": 900
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k10e003j6ytpvkb2b3s8",
+      "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+      "arrivalIslandId": "cmwi7k0vg00176ytp39k577lj",
+      "distanceKm": 70,
+      "estimatedDurationMinutes": 95,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.775Z",
+      "updatedAt": "2026-11-26T20:09:26.236Z",
+      "departureIsland": {
+        "id": "cmwi7k0ui000n6ytp9o47f5fd",
+        "code": "VIA",
+        "nameEn": "Velana Airport",
+        "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0vg00176ytp39k577lj",
+        "code": "KEY",
+        "nameEn": "Keyodhoo",
+        "nameDv": "ކޭއޮދޫ",
+        "atoll": {
+          "id": "cmwi7k0tn000a6ytpu75mgq6w",
+          "code": "V",
+          "nameEn": "Vaavu",
+          "nameDv": "ވާއްވު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k10e003j6ytpvkb2b3s8-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 1050
+        },
+        {
+          "id": "cmwi7k10e003j6ytpvkb2b3s8-12:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 720,
+          "basePrice": 1050
+        },
+        {
+          "id": "cmwi7k10e003j6ytpvkb2b3s8-16:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 960,
+          "basePrice": 1050
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k10b003h6ytp59eonpqt",
+      "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+      "arrivalIslandId": "cmwi7k0vc00156ytpgfpjlpyc",
+      "distanceKm": 65,
+      "estimatedDurationMinutes": 90,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.772Z",
+      "updatedAt": "2026-11-26T20:09:26.233Z",
+      "departureIsland": {
+        "id": "cmwi7k0ui000n6ytp9o47f5fd",
+        "code": "VIA",
+        "nameEn": "Velana Airport",
+        "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0vc00156ytpgfpjlpyc",
+        "code": "FUL",
+        "nameEn": "Fulidhoo",
+        "nameDv": "ފުލިދޫ",
+        "atoll": {
+          "id": "cmwi7k0tn000a6ytpu75mgq6w",
+          "code": "V",
+          "nameEn": "Vaavu",
+          "nameDv": "ވާއްވު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k10b003h6ytp59eonpqt-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 975
+        },
+        {
+          "id": "cmwi7k10b003h6ytp59eonpqt-12:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 720,
+          "basePrice": 975
+        },
+        {
+          "id": "cmwi7k10b003h6ytp59eonpqt-16:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 960,
+          "basePrice": 975
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k108003f6ytpeo7qf48h",
+      "departureIslandId": "cmwi7k0um000p6ytpbdghjipn",
+      "arrivalIslandId": "cmwi7k0ux000v6ytpb2nmepu0",
+      "distanceKm": 3,
+      "estimatedDurationMinutes": 8,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.768Z",
+      "updatedAt": "2026-11-26T20:09:26.230Z",
+      "departureIsland": {
+        "id": "cmwi7k0um000p6ytpbdghjipn",
+        "code": "MAA",
+        "nameEn": "Maamendhoo",
+        "nameDv": "މާމެންދޫ",
+        "atoll": {
+          "id": "cmwi7k0u2000g6ytpbq5y9acg",
+          "code": "GA",
+          "nameEn": "Gaafu Alifu",
+          "nameDv": "ގާފު އަލިފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0ux000v6ytpb2nmepu0",
+        "code": "GUL",
+        "nameEn": "Gulhi",
+        "nameDv": "ގުޅި",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k108003f6ytpeo7qf48h-07:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 450,
+          "basePrice": 45
+        },
+        {
+          "id": "cmwi7k108003f6ytpeo7qf48h-09:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 570,
+          "basePrice": 45
+        },
+        {
+          "id": "cmwi7k108003f6ytpeo7qf48h-11:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 690,
+          "basePrice": 45
+        },
+        {
+          "id": "cmwi7k108003f6ytpeo7qf48h-13:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 810,
+          "basePrice": 45
+        },
+        {
+          "id": "cmwi7k108003f6ytpeo7qf48h-15:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 930,
+          "basePrice": 45
+        },
+        {
+          "id": "cmwi7k108003f6ytpeo7qf48h-17:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 1050,
+          "basePrice": 45
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k104003d6ytp09ios3iu",
+      "departureIslandId": "cmwi7k0um000p6ytpbdghjipn",
+      "arrivalIslandId": "cmwi7k0ut000t6ytp6bs3xzfz",
+      "distanceKm": 5,
+      "estimatedDurationMinutes": 10,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.765Z",
+      "updatedAt": "2026-11-26T20:09:26.227Z",
+      "departureIsland": {
+        "id": "cmwi7k0um000p6ytpbdghjipn",
+        "code": "MAA",
+        "nameEn": "Maamendhoo",
+        "nameDv": "މާމެންދޫ",
+        "atoll": {
+          "id": "cmwi7k0u2000g6ytpbq5y9acg",
+          "code": "GA",
+          "nameEn": "Gaafu Alifu",
+          "nameDv": "ގާފު އަލިފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0ut000t6ytp6bs3xzfz",
+        "code": "GUR",
+        "nameEn": "Guraidhoo",
+        "nameDv": "ގުރައިދޫ",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k104003d6ytp09ios3iu-07:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 450,
+          "basePrice": 75
+        },
+        {
+          "id": "cmwi7k104003d6ytp09ios3iu-09:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 570,
+          "basePrice": 75
+        },
+        {
+          "id": "cmwi7k104003d6ytp09ios3iu-11:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 690,
+          "basePrice": 75
+        },
+        {
+          "id": "cmwi7k104003d6ytp09ios3iu-13:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 810,
+          "basePrice": 75
+        },
+        {
+          "id": "cmwi7k104003d6ytp09ios3iu-15:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 930,
+          "basePrice": 75
+        },
+        {
+          "id": "cmwi7k104003d6ytp09ios3iu-17:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 1050,
+          "basePrice": 75
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k101003b6ytpzd8nwzdn",
+      "departureIslandId": "cmwi7k0um000p6ytpbdghjipn",
+      "arrivalIslandId": "cmwi7k0uq000r6ytpuzcnptcu",
+      "distanceKm": 8,
+      "estimatedDurationMinutes": 15,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.761Z",
+      "updatedAt": "2026-11-26T20:09:26.223Z",
+      "departureIsland": {
+        "id": "cmwi7k0um000p6ytpbdghjipn",
+        "code": "MAA",
+        "nameEn": "Maamendhoo",
+        "nameDv": "މާމެންދޫ",
+        "atoll": {
+          "id": "cmwi7k0u2000g6ytpbq5y9acg",
+          "code": "GA",
+          "nameEn": "Gaafu Alifu",
+          "nameDv": "ގާފު އަލިފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0uq000r6ytpuzcnptcu",
+        "code": "DHI",
+        "nameEn": "Dhigurah",
+        "nameDv": "ދިގުރަށް",
+        "atoll": {
+          "id": "cmwi7k0tk00096ytpc0mzzmep",
+          "code": "ADh",
+          "nameEn": "Alifu Dhaalu",
+          "nameDv": "އަލިފު ދާލު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k101003b6ytpzd8nwzdn-07:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 450,
+          "basePrice": 120
+        },
+        {
+          "id": "cmwi7k101003b6ytpzd8nwzdn-09:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 570,
+          "basePrice": 120
+        },
+        {
+          "id": "cmwi7k101003b6ytpzd8nwzdn-11:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 690,
+          "basePrice": 120
+        },
+        {
+          "id": "cmwi7k101003b6ytpzd8nwzdn-13:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 810,
+          "basePrice": 120
+        },
+        {
+          "id": "cmwi7k101003b6ytpzd8nwzdn-15:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 930,
+          "basePrice": 120
+        },
+        {
+          "id": "cmwi7k101003b6ytpzd8nwzdn-17:30",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 1050,
+          "basePrice": 120
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k0zx00396ytpo0r9s1yt",
+      "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+      "arrivalIslandId": "cmwi7k0v0000x6ytpes4hapw9",
+      "distanceKm": 33,
+      "estimatedDurationMinutes": 38,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.758Z",
+      "updatedAt": "2026-11-26T20:09:26.220Z",
+      "departureIsland": {
+        "id": "cmwi7k0ui000n6ytp9o47f5fd",
+        "code": "VIA",
+        "nameEn": "Velana Airport",
+        "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0v0000x6ytpes4hapw9",
+        "code": "HIM",
+        "nameEn": "Himandhoo",
+        "nameDv": "ހިމަންދޫ",
+        "atoll": {
+          "id": "cmwi7k0th00086ytperq4e5cz",
+          "code": "AA",
+          "nameEn": "Alifu Alifu",
+          "nameDv": "އަލިފު އަލިފު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k0zx00396ytpo0r9s1yt-07:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 420,
+          "basePrice": 495
+        },
+        {
+          "id": "cmwi7k0zx00396ytpo0r9s1yt-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 495
+        },
+        {
+          "id": "cmwi7k0zx00396ytpo0r9s1yt-09:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 540,
+          "basePrice": 495
+        },
+        {
+          "id": "cmwi7k0zx00396ytpo0r9s1yt-10:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 600,
+          "basePrice": 495
+        },
+        {
+          "id": "cmwi7k0zx00396ytpo0r9s1yt-11:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 660,
+          "basePrice": 495
+        },
+        {
+          "id": "cmwi7k0zx00396ytpo0r9s1yt-12:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 720,
+          "basePrice": 495
+        },
+        {
+          "id": "cmwi7k0zx00396ytpo0r9s1yt-13:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 780,
+          "basePrice": 495
+        },
+        {
+          "id": "cmwi7k0zx00396ytpo0r9s1yt-14:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 840,
+          "basePrice": 495
+        },
+        {
+          "id": "cmwi7k0zx00396ytpo0r9s1yt-15:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 900,
+          "basePrice": 495
+        },
+        {
+          "id": "cmwi7k0zx00396ytpo0r9s1yt-16:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 960,
+          "basePrice": 495
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k0zu00376ytp6cd42zz8",
+      "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+      "arrivalIslandId": "cmwi7k0v900136ytpjmhyjz83",
+      "distanceKm": 25,
+      "estimatedDurationMinutes": 28,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.755Z",
+      "updatedAt": "2026-11-26T20:09:26.216Z",
+      "departureIsland": {
+        "id": "cmwi7k0ui000n6ytp9o47f5fd",
+        "code": "VIA",
+        "nameEn": "Velana Airport",
+        "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0v900136ytpjmhyjz83",
+        "code": "THU",
+        "nameEn": "Thulusdhoo",
+        "nameDv": "ތުލުސްދޫ",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k0zu00376ytp6cd42zz8-07:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 420,
+          "basePrice": 375
+        },
+        {
+          "id": "cmwi7k0zu00376ytp6cd42zz8-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 375
+        },
+        {
+          "id": "cmwi7k0zu00376ytp6cd42zz8-09:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 540,
+          "basePrice": 375
+        },
+        {
+          "id": "cmwi7k0zu00376ytp6cd42zz8-10:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 600,
+          "basePrice": 375
+        },
+        {
+          "id": "cmwi7k0zu00376ytp6cd42zz8-11:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 660,
+          "basePrice": 375
+        },
+        {
+          "id": "cmwi7k0zu00376ytp6cd42zz8-12:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 720,
+          "basePrice": 375
+        },
+        {
+          "id": "cmwi7k0zu00376ytp6cd42zz8-13:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 780,
+          "basePrice": 375
+        },
+        {
+          "id": "cmwi7k0zu00376ytp6cd42zz8-14:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 840,
+          "basePrice": 375
+        },
+        {
+          "id": "cmwi7k0zu00376ytp6cd42zz8-15:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 900,
+          "basePrice": 375
+        },
+        {
+          "id": "cmwi7k0zu00376ytp6cd42zz8-16:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 960,
+          "basePrice": 375
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k0zr00356ytpcx6ulm03",
+      "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+      "arrivalIslandId": "cmwi7k0v3000z6ytpitzdgpwr",
+      "distanceKm": 38,
+      "estimatedDurationMinutes": 45,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.751Z",
+      "updatedAt": "2026-11-26T20:09:26.213Z",
+      "departureIsland": {
+        "id": "cmwi7k0ui000n6ytp9o47f5fd",
+        "code": "VIA",
+        "nameEn": "Velana Airport",
+        "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0v3000z6ytpitzdgpwr",
+        "code": "HUR",
+        "nameEn": "Huraa",
+        "nameDv": "ހުރާ",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k0zr00356ytpcx6ulm03-07:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 420,
+          "basePrice": 570
+        },
+        {
+          "id": "cmwi7k0zr00356ytpcx6ulm03-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 570
+        },
+        {
+          "id": "cmwi7k0zr00356ytpcx6ulm03-09:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 540,
+          "basePrice": 570
+        },
+        {
+          "id": "cmwi7k0zr00356ytpcx6ulm03-10:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 600,
+          "basePrice": 570
+        },
+        {
+          "id": "cmwi7k0zr00356ytpcx6ulm03-11:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 660,
+          "basePrice": 570
+        },
+        {
+          "id": "cmwi7k0zr00356ytpcx6ulm03-12:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 720,
+          "basePrice": 570
+        },
+        {
+          "id": "cmwi7k0zr00356ytpcx6ulm03-13:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 780,
+          "basePrice": 570
+        },
+        {
+          "id": "cmwi7k0zr00356ytpcx6ulm03-14:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 840,
+          "basePrice": 570
+        },
+        {
+          "id": "cmwi7k0zr00356ytpcx6ulm03-15:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 900,
+          "basePrice": 570
+        },
+        {
+          "id": "cmwi7k0zr00356ytpcx6ulm03-16:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 960,
+          "basePrice": 570
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k11z00506ytpzz99zzzzz",
+      "departureIslandId": "cmwi7k0ui000n6ytp9o47f5fd",
+      "arrivalIslandId": "cmwi7k11x004z6ytpzz88zzzzz",
+      "distanceKm": 1,
+      "estimatedDurationMinutes": 5,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.748Z",
+      "updatedAt": "2026-11-26T20:09:26.210Z",
+      "departureIsland": {
+        "id": "cmwi7k0ui000n6ytp9o47f5fd",
+        "code": "VIA",
+        "nameEn": "Velana Airport",
+        "nameDv": "ވެލާނާ އޭއްޕޯޓް",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k11x004z6ytpzz88zzzzz",
+        "code": "MLE",
+        "nameEn": "Malé",
+        "nameDv": "މާލެ",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k11z00506ytpzz99zzzzz-07:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 420,
+          "basePrice": 150
+        },
+        {
+          "id": "cmwi7k11z00506ytpzz99zzzzz-09:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 540,
+          "basePrice": 150
+        },
+        {
+          "id": "cmwi7k11z00506ytpzz99zzzzz-11:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 660,
+          "basePrice": 150
+        },
+        {
+          "id": "cmwi7k11z00506ytpzz99zzzzz-14:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 840,
+          "basePrice": 150
+        },
+        {
+          "id": "cmwi7k11z00506ytpzz99zzzzz-17:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 1020,
+          "basePrice": 150
+        }
+      ]
+    },
+    {
+      "id": "cmwi7k11y00516ytpzz99zzzzz",
+      "departureIslandId": "cmwi7k11x004z6ytpzz88zzzzz",
+      "arrivalIslandId": "cmwi7k0x600256ytp7p29eoax",
+      "distanceKm": 250,
+      "estimatedDurationMinutes": 70,
+      "routeType": "speedboat",
+      "isActive": true,
+      "createdAt": "2026-11-15T19:08:47.745Z",
+      "updatedAt": "2026-11-26T20:09:26.208Z",
+      "departureIsland": {
+        "id": "cmwi7k11x004z6ytpzz88zzzzz",
+        "code": "MLE",
+        "nameEn": "Malé",
+        "nameDv": "މާލެ",
+        "atoll": {
+          "id": "cmwi7k0tf00076ytpyuiquk3s",
+          "code": "K",
+          "nameEn": "Kaafu",
+          "nameDv": "ކާފު"
+        }
+      },
+      "arrivalIsland": {
+        "id": "cmwi7k0x600256ytp7p29eoax",
+        "code": "GAN",
+        "nameEn": "Gan",
+        "nameDv": "ގަން",
+        "atoll": {
+          "id": "cmwi7k0ub000j6ytp90pdas08",
+          "code": "S",
+          "nameEn": "Seenu",
+          "nameDv": "ސީނު"
+        }
+      },
+      "schedules": [
+        {
+          "id": "cmwi7k11y00516ytpzz99zzzzz-08:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 480,
+          "basePrice": 850
+        },
+        {
+          "id": "cmwi7k11y00516ytpzz99zzzzz-13:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 780,
+          "basePrice": 850
+        },
+        {
+          "id": "cmwi7k11y00516ytpzz99zzzzz-17:00",
+          "scheduleType": "scheduled",
+          "departureTimeMinutes": 1020,
+          "basePrice": 850
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 24,
+    "totalPages": 2
+  }
+}
